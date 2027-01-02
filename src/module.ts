@@ -77,6 +77,10 @@ const bff: NuxtModule<ModuleOptions, { basePath: string }, true> = defineNuxtMod
 
     const serverUtils = resolver.resolve('./runtime/server/utils/bff')
     const sharedErrors = resolver.resolve('./runtime/shared/errors')
+    const aliases = { '#bff': serverUtils }
+    Object.assign(nuxt.options.alias, aliases)
+    const nitro = (nuxt.options as unknown as { nitro: { alias?: Record<string, string> } }).nitro
+    nitro.alias = { ...nitro.alias, ...aliases }
     addServerImports([
       ...['bffFetch', 'proxyBffRequest', 'getBffUpstream', 'getBffRequestId', 'createBffError'].map(name => ({ name, from: serverUtils })),
       ...ERROR_UTILS.map(name => ({ name, from: sharedErrors })),

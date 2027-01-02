@@ -6,7 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-## [2.3.1] - 2027-01-02
+## [2.4.0] - 2027-01-02
+
+### Added
+
+- `#bff`: the server utilities by name, `import { bffFetch } from '#bff'`, typed in every part of the app, tests of server files included.
 
 ### Fixed
 
