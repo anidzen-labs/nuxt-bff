@@ -53,7 +53,7 @@
 - Անանուն `GET`-երը քեշավորում է Nitro storage-ում stale-while-revalidate-ով, բանալին կազմվում է URL-ից, `Accept`-ից և `Accept-Language`-ից։
 - Հարցումների սահմանաչափ ըստ IP-ի, request id-ի փոխանցում, `Server-Timing`, health էնդփոինթ բալանսավորողի համար։
 - `useBff`, `useLazyBff` և `$bff` էջերի համար. SSR-ի ժամանակ փոխանցվում են էջի հարցման վերնագրերը։
-- `bffFetch` և `proxyBffRequest` հավելվածի սեփական սերվերային ռաութների համար։
+- `bffFetch` և `proxyBffRequest` հավելվածի սեփական սերվերային ռաութների համար՝ ավտոներմուծմամբ կամ անունով, `import { bffFetch } from '#bff'`։
 - `bff:request`, `bff:response` և `bff:error` Nitro հուկեր՝ լիազորման շերտի, լոգերի կամ մետրիկաների համար։
 - Upstream-ների հասցեները և ստատիկ վերնագրերը փոխվում են ըստ միջավայրի `NUXT_BFF_UPSTREAMS_<NAME>_*` փոփոխականներով, առանց վերակառուցման։
 

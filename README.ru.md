@@ -53,7 +53,7 @@
 - Кеширует анонимные `GET` в Nitro storage со stale-while-revalidate, ключ собирается из URL, `Accept` и `Accept-Language`.
 - Лимит запросов на IP, сквозной request id, `Server-Timing`, health-эндпоинт для балансировщика.
 - `useBff`, `useLazyBff` и `$bff` для страниц, при SSR с заголовками исходного запроса страницы.
-- `bffFetch` и `proxyBffRequest` для собственных серверных роутов приложения.
+- `bffFetch` и `proxyBffRequest` для собственных серверных роутов приложения: автоимпортом или по имени, `import { bffFetch } from '#bff'`.
 - Nitro-хуки `bff:request`, `bff:response` и `bff:error` для слоя авторизации, логов и метрик.
 - Адреса апстримов и статические заголовки меняются под окружение через `NUXT_BFF_UPSTREAMS_<NAME>_*` без пересборки.
 

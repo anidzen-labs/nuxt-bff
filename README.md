@@ -53,7 +53,7 @@
 - Caches anonymous `GET`s in Nitro storage, with stale-while-revalidate, keyed by URL, `Accept` and `Accept-Language`.
 - Rate limit per IP, request id propagation, `Server-Timing`, a health endpoint for load balancers.
 - `useBff`, `useLazyBff` and `$bff` for pages, with the page request's headers forwarded during SSR.
-- `bffFetch` and `proxyBffRequest` for the app's own server routes.
+- `bffFetch` and `proxyBffRequest` for the app's own server routes, auto-imported or by name: `import { bffFetch } from '#bff'`.
 - `bff:request`, `bff:response` and `bff:error` Nitro hooks for an auth layer, logging or metrics.
 - Upstream URLs and static headers can be changed per environment through `NUXT_BFF_UPSTREAMS_<NAME>_*`, without a rebuild.
 

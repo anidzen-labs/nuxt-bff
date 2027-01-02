@@ -1,6 +1,6 @@
 {
   "name": "@anidzen/nuxt-bff",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "type": "module",
   "private": false,
   "description": "Nuxt 4 module for a backend-for-frontend layer: allowlisted streaming proxy to one or more backend APIs, server fetch utils and client composables",
